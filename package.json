@@ -1,0 +1,9 @@
+{
+  "name": "cinescope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Movie discovery and rating website",
+  "main": "src/server.js",
+  "scripts": {"start": "node src/server.js", "dev": "node --watch src/server.js"},
+  "dependencies": {"better-sqlite3": "^12.2.0", "dotenv": "^16.4.7", "express": "^5.1.0"}
+}
