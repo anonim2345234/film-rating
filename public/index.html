@@ -13,7 +13,7 @@
 <body>
   <header class="site-header">
     <a class="logo" href="#home">logo</a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+
     <nav class="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Company</a></nav>
   </header>
   <main id="home">
@@ -32,18 +32,6 @@
     </section>
   </main>
   <footer class="site-footer"><p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p></footer>
-  <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const navigation = document.querySelector('.navigation');
-    menuButton.addEventListener('click', () => {
-      const open = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', String(!open));
-      navigation.classList.toggle('is-open', !open);
-    });
-    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      menuButton.setAttribute('aria-expanded', 'false');
-      navigation.classList.remove('is-open');
-    }));
-  </script>
+
 </body>
 </html>
