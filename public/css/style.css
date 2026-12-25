@@ -7,8 +7,6 @@ body{margin:0;min-width:320px;min-height:100vh;display:flex;flex-direction:colum
 .navigation{display:flex;align-items:center;gap:2.2rem}
 .navigation a{color:#333;text-decoration:none;font-size:.78rem;transition:color .2s}
 .navigation a:hover{color:#ef6b2e}
-.menu-toggle{display:none;border:0;background:transparent;padding:.5rem;cursor:pointer}
-.menu-toggle span{display:block;width:1.45rem;height:2px;margin:4px 0;background:#333}
 main{width:100%;flex:1}
 .intro{width:min(70%,54rem);margin:5vh auto 2.6rem;text-align:center}
 h1{margin:0 auto 1rem;font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.25;font-weight:800}
@@ -28,5 +26,5 @@ h1{margin:0 auto 1rem;font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.25;font-
 .site-footer{width:100%;min-height:5rem;padding:1.25rem 10vw;display:flex;justify-content:center;align-items:center;background:#292929;color:#f4f4f4;text-align:center}
 .site-footer p{margin:0;font-size:.66rem;line-height:1.6}
 @media(max-width:900px){.site-header{padding:0 7vw}.intro,.services{width:82%}.services{gap:.45rem}.service-card{width:calc((100% - .9rem)/3)}}
-@media(max-width:600px){.site-header{min-height:4.5rem;padding:0 6vw}.menu-toggle{display:block}.navigation{position:absolute;z-index:5;top:4.5rem;left:0;right:0;display:none;padding:1rem 6vw 1.25rem;flex-direction:column;align-items:flex-start;gap:1rem;background:#fff;box-shadow:0 .5rem 1rem rgba(0,0,0,.08)}.navigation.is-open{display:flex}.intro,.services{width:88%}.intro{margin:3vh auto 1.8rem}h1{font-size:clamp(1.65rem,7vw,2.2rem)}.intro-copy{font-size:.73rem}.services{gap:.45rem;margin-bottom:1.5rem}.service-card{width:calc((100% - .9rem)/3);min-width:0}.card-title{font-size:clamp(.42rem,2vw,.62rem);letter-spacing:.04em}.card-icon{width:54%;height:54%}.site-footer{min-height:4.5rem;padding:1rem 6vw}.site-footer p{font-size:.58rem}}
+@media(max-width:600px){.site-header{min-height:4.5rem;padding:0 6vw}.navigation{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:1rem}.intro,.services{width:88%}.intro{margin:3vh auto 1.8rem}h1{font-size:clamp(1.65rem,7vw,2.2rem)}.intro-copy{font-size:.73rem}.services{gap:.45rem;margin-bottom:1.5rem}.service-card{width:calc((100% - .9rem)/3);min-width:0}.card-title{font-size:clamp(.42rem,2vw,.62rem);letter-spacing:.04em}.card-icon{width:54%;height:54%}.site-footer{min-height:4.5rem;padding:1rem 6vw}.site-footer p{font-size:.58rem}}
 @media(max-width:360px){.services{width:92%;gap:.3rem}.service-card{width:calc((100% - .6rem)/3)}}
