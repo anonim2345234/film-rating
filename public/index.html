@@ -1,6 +1,49 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="CINEscope — фильмы и оценки зрителей"><title>CINEscope — мир кино</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css"><script src="/js/app.js" defer></script></head><body>
-<header class="topbar"><a class="brand" href="/"><b>C</b>CINE<span>scope</span></a><nav><a href="#catalog">Фильмы</a><a href="#about">О проекте</a></nav><a class="top-note" href="#catalog">Твоя следующая история ↗</a></header>
-<main><section class="hero"><div class="hero-copy"><p class="eyebrow">● ТВОЯ ТЕРРИТОРИЯ КИНО</p><h1>Каждый фильм<br>оставляет <em>след.</em></h1><p class="intro">Открывай истории, находи любимые фильмы и делись своим впечатлением. Всё кино — в одном месте.</p><a class="cta" href="#catalog">Исследовать фильмы <span>→</span></a></div><div class="hero-art"><div class="orbit"></div><img class="poster poster-a" src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Оппенгеймер"><img class="poster poster-b" src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" alt="Человек-паук"><div class="score">★ 9.2<small>ВЫБОР ЗРИТЕЛЕЙ</small></div></div><div class="hero-foot"><span>01 / 04</span><span>ПРОКРУТИ ВНИЗ</span><span>EST. 2026</span></div></section>
-<section class="catalog" id="catalog"><div class="section-head"><div><p class="eyebrow">КОЛЛЕКЦИЯ CINESCOPE</p><h2>Выбери свой <em>фильм.</em></h2></div><p>От культовой классики до новых открытий — найди то, что захочется пересмотреть.</p></div><div class="toolbar"><label class="search">⌕ <input id="searchInput" type="search" placeholder="Найти фильм..."></label><div class="filters" id="genreFilters"><button class="active" data-genre="Все">Все фильмы</button><button data-genre="Драма">Драма</button><button data-genre="Фантастика">Фантастика</button><button data-genre="Боевик">Боевик</button><button data-genre="Триллер">Триллер</button></div></div><div class="movie-grid" id="movieGrid"><p class="loading">Загружаем коллекцию...</p></div><p class="empty hidden" id="emptyState">Ничего не найдено.</p></section><section class="quote" id="about"><span>“</span><p>Великие истории не заканчиваются на титрах.<br><em>Они продолжаются в нас.</em></p><small>CINESCOPE — ТВОЙ ВЗГЛЯД НА КИНО</small></section></main>
-<footer><a class="brand" href="/"><b>C</b>CINE<span>scope</span></a><span>© 2026 CINEscope. Сделано для любителей кино.</span><a href="#catalog">К НАЧАЛУ ↑</a></footer><dialog id="movieDialog"><button class="close" id="dialogClose">×</button><div id="dialogContent"></div></dialog></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Business consulting, strategy and investment solutions.">
+  <title>Responsive Solutions — Business Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">logo</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="navigation" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Company</a></nav>
+  </header>
+  <main id="home">
+    <section class="intro" id="about">
+      <h1>We'll help manage your business</h1>
+      <p class="intro-copy">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+      <p class="image-credit">Images from <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>
+    </section>
+    <section class="services" aria-label="Our business services">
+      <a class="service-card photo-card" href="#consultations"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85" alt="Business people working together"><span class="card-shade"></span><span class="card-title">CONSULTATIONS</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="49" cy="72" rx="25" ry="9"/><path d="M24 72V42c0-5 11-9 25-9s25 4 25 9v30M24 42c0 5 11 9 25 9s25-4 25-9M24 56c0 5 11 9 25 9s25-4 25-9M49 33V18m-9 0h18"/><circle cx="75" cy="24" r="13"/><path d="M75 17v14m-5-10h8m-8 6h8"/></svg></a>
+      <a class="service-card color-card strategy" href="#strategy"><span class="card-title">STRATEGY</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M23 78h57M30 76l5-24 12-12 8-18 8 18 12 12 4 24M39 53h28M44 41h18M50 22l5-10 5 10M55 12v-5M42 62l13-9 13 9-13 9z"/></svg></a>
+      <a class="service-card photo-card" href="#investment"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Colleagues discussing a project"><span class="card-shade"></span><span class="card-title">INVESTMENT</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="31"/><path d="M50 28v44M63 38c-3-8-23-9-25 2-3 13 26 7 25 21-1 12-22 13-28 3"/></svg></a>
+      <a class="service-card color-card marketing" href="#marketing"><span class="card-title">MARKETING</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 45l52-20v43L18 48zM70 34l12-8v40l-12-8M26 51l9 25h13L39 55M18 45v12M80 20l7-7m-2 22 10-2M80 70l8 8"/></svg></a>
+      <a class="service-card photo-card" href="#startups"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85" alt="Startup team collaborating"><span class="card-shade"></span><span class="card-title">STARTUPS</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 72l18-18m-9 0 9 0 0 9M49 24c16-13 31-12 31-12s1 15-12 31c-10 13-25 17-33 9-8-8-4-18 14-28zM48 49l-2 20 13-11M30 68l-8 10m10-1-1 9M68 24l8 8"/><circle cx="65" cy="32" r="5"/></svg></a>
+      <a class="service-card color-card crisis" href="#crisis"><span class="card-title">ANTI-CRISIS</span><svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 76h70M23 76V36h18v40M47 76V22h18v54M71 76V45h12v31M27 45h10M27 55h10M51 34h10M51 45h10M51 56h10M20 20l12-9 12 9M32 11v15M70 15l8-8 8 8"/></svg></a>
+    </section>
+  </main>
+  <footer class="site-footer"><p>Sample text. Click to select the text box. Click again or double click to start editing the text.</p></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.navigation');
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      navigation.classList.toggle('is-open', !open);
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      menuButton.setAttribute('aria-expanded', 'false');
+      navigation.classList.remove('is-open');
+    }));
+  </script>
+</body>
+</html>
